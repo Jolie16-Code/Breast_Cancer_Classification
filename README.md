@@ -19,7 +19,7 @@ The trained models and preprocessing scaler are saved using Joblib and integrate
 
 Experience the deployed application:
 
-**[Launch AreolaDetect – Breast Cancer Classification](https://breast-cancer-classification-tdshrermxdgqx4t4rfph8.streamlit.app/)**
+**[Launch AreolaDetect – Breast Cancer Classification](https://breastcancerclassification-7t4w7bjyr6vwzit6ouqzju.streamlit.app/)**
 
 
 The application provides interactive diagnostic measurements, model selection, real-time predictions and probability visualisation.
