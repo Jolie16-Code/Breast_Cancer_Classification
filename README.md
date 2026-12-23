@@ -15,6 +15,14 @@ Three classification models were trained and evaluated:
 - Random Forest
 
 The trained models and preprocessing scaler are saved using Joblib and integrated into a Streamlit web application.
+## 🚀 Live Demo
+
+Experience the deployed application:
+
+**[Launch AreolaDetect – Breast Cancer Classification](https://breast-cancer-classification-tdshrermxdgqx4t4rfph8.streamlit.app/)**
+
+
+The application provides interactive diagnostic measurements, model selection, real-time predictions and probability visualisation.
 
 ## Machine Learning Models
 
